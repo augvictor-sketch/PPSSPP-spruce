@@ -5,19 +5,19 @@ on:
     inputs:
       ppsspp_version:
         description: 'PPSSPP version tag'
-        default: 'v1.20.3'
+        default: 'v1.20.4'
   workflow_call:
     inputs:
       ppsspp_version:
         type: string
-        default: 'v1.20.3'
+        default: 'v1.20.4'
 
 permissions:
   contents: write
   packages: write
 
 env:
-  IMAGE: ghcr.io/spruceui/ppsspp-builder-flip
+  IMAGE: ghcr.io/augvictor-sketch/ppsspp-builder-flip
 
 jobs:
   build:
